@@ -13,7 +13,7 @@
 ## 手动复现
 
 1. 安装并启用 WuPage 网页翻译，打开「视频字幕」
-2. 在仓库目录启动本地服务器：`python3 -m http.server 8765`
+2. 在仓库目录启动本地服务器：`node server.mjs`
 3. Chrome 打开 <http://127.0.0.1:8765/media/repro.mp4>（`media/repro.mp4` 为 ffmpeg 合成的 540×960 H.264 测试视频），播放或暂停均可
 4. 观察画面：正常 6 秒 → 全黑 6 秒 → 正常 6 秒 → 全黑 6 秒…… 周期 12 秒
 
